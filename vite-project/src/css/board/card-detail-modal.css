@@ -1,0 +1,246 @@
+.card-modal {
+  width: min(760px, 100%);
+}
+
+.card-modal__header {
+  border-bottom: none;
+  padding: 24px 28px 12px;
+}
+
+.card-modal__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.card-modal__title-icon {
+  color: #0c66e4;
+}
+
+.card-modal__title-input {
+  flex: 1;
+  font-size: 22px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  color: #172b4d;
+  background: transparent;
+}
+
+.card-modal__meta {
+  padding: 0 28px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #5e6c84;
+  font-size: 13px;
+}
+
+.card-modal__schedule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 28px 18px;
+  color: #44546f;
+  font-size: 13px;
+}
+
+.card-modal__schedule svg {
+  color: #0c66e4;
+}
+
+.card-modal__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(12, 102, 228, 0.08);
+  color: #0c3d96;
+  font-weight: 600;
+}
+
+.card-modal__chip strong {
+  font-weight: 700;
+}
+
+.card-modal__chip--due {
+  background: rgba(233, 115, 88, 0.16);
+  color: #c63f27;
+}
+
+.card-modal__schedule-placeholder {
+  font-style: italic;
+  color: #7a869a;
+}
+
+.card-meta__list-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(12, 102, 228, 0.2);
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(12, 102, 228, 0.12);
+  color: #0c66e4;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.card-meta__list-trigger:hover {
+  background: rgba(12, 102, 228, 0.2);
+  border-color: rgba(12, 102, 228, 0.35);
+}
+
+.card-modal__body {
+  padding: 0 24px 24px;
+  display: flex;
+  gap: 20px;
+}
+
+.card-modal__main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-section__header {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #172b4d;
+}
+
+.card-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(9, 30, 66, 0.08);
+  background: rgba(247, 249, 255, 0.95);
+  box-shadow: 0 12px 24px rgba(15, 30, 89, 0.14);
+}
+
+.card-toolbar__group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-toolbar__group + .card-toolbar__group {
+  margin-left: 12px;
+  padding-left: 12px;
+  border-left: 1px solid rgba(9, 30, 66, 0.1);
+}
+
+.card-toolbar__button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: #172b4d;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.card-toolbar__button:hover,
+.card-toolbar__button:focus-visible {
+  background: rgba(12, 102, 228, 0.16);
+  color: #0c66e4;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.card-modal__aside {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-aside-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px;
+  border: 1px solid #dfe1e6;
+  background: #f7f8fa;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #172b4d;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.card-aside-btn svg {
+  color: #0c66e4;
+}
+
+.card-aside-btn:hover {
+  background: #e9edf5;
+  border-color: #c1c7d0;
+}
+
+.card-aside-btn--danger {
+  background: #ffebe6;
+  border-color: #ffebe6;
+  color: #c9372c;
+}
+
+.card-aside-btn--danger svg {
+  color: #c9372c;
+}
+
+.card-aside-btn--danger:hover {
+  background: #ffd5cc;
+}
+
+@media (max-width: 960px) {
+  .card-modal {
+    width: 100%;
+  }
+
+  .card-modal__body {
+    flex-direction: column;
+  }
+
+  .card-modal__aside {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .card-aside-btn {
+    flex: 1 1 calc(50% - 12px);
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .card-modal__body {
+    padding: 16px 20px 20px;
+  }
+
+  .card-aside-btn {
+    flex: 1 1 100%;
+  }
+}

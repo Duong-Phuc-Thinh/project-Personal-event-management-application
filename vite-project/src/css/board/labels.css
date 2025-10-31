@@ -1,0 +1,48 @@
+.board-label-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.board-label-option:hover {
+  background: rgba(9, 30, 66, 0.08);
+}
+
+.board-label-option__pill {
+  flex: 1;
+  font-weight: 600;
+  font-size: 13px;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.board-label-color-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.board-label-color {
+  width: 42px;
+  height: 28px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-size: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.board-label-color:hover {
+  transform: translateY(-2px);
+}
+
+.board-label-color.selected {
+  border-color: #172b4d;
+}

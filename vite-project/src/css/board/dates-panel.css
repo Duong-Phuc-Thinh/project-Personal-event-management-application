@@ -1,0 +1,194 @@
+.board-popover__calendar {
+  border: 1px solid rgba(9, 30, 66, 0.05);
+  border-radius: 12px;
+  padding: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 22px rgba(9, 30, 66, 0.08);
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #172b4d;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+}
+
+.calendar-header span {
+  flex: 1;
+  text-align: center;
+}
+
+.calendar-nav {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(12, 102, 228, 0.16);
+  color: #0c66e4;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.calendar-nav:hover {
+  background: rgba(12, 102, 228, 0.26);
+  transform: translateY(-1px);
+}
+
+.calendar-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.calendar-grid--interactive {
+  cursor: default;
+}
+
+.calendar-grid__day {
+  font-weight: 600;
+  color: rgba(68, 84, 111, 0.88);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.calendar-grid__cell {
+  position: relative;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #172b4d;
+  cursor: pointer;
+  padding: 0;
+  aspect-ratio: 1 / 1;
+  min-height: 36px;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.calendar-grid__cell:hover {
+  background: rgba(12, 102, 228, 0.18);
+  color: #0b3a91;
+  transform: translateY(-1px);
+}
+
+.calendar-grid__cell--outside {
+  color: rgba(68, 84, 111, 0.45);
+}
+
+.calendar-grid__cell--today {
+  box-shadow: inset 0 0 0 1px rgba(12, 102, 228, 0.6);
+  font-weight: 700;
+}
+
+.calendar-grid__cell--range {
+  background: rgba(12, 102, 228, 0.08);
+}
+
+.calendar-grid__cell--selected-start {
+  background: rgba(31, 132, 90, 0.18);
+  color: #1f845a;
+  box-shadow: inset 0 0 0 2px rgba(31, 132, 90, 0.45);
+}
+
+.calendar-grid__cell--selected-due {
+  background: #0c66e4;
+  color: #ffffff;
+  box-shadow: 0 8px 16px rgba(12, 102, 228, 0.28);
+}
+
+.calendar-grid__cell--selected-start.calendar-grid__cell--selected-due {
+  background: linear-gradient(135deg, #0c66e4 0%, #1f845a 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(12, 102, 228, 0.35);
+}
+
+.calendar-grid__cell--selected-start:hover,
+.calendar-grid__cell--selected-due:hover {
+  transform: none;
+}
+
+.calendar-grid__number {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.board-popover__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 13px;
+}
+
+.date-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.date-field__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #44546f;
+  cursor: pointer;
+}
+
+.date-field--active .date-field__label {
+  color: #0c66e4;
+}
+
+.date-field__inputs {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.date-field__inputs--single {
+  grid-template-columns: 1fr;
+}
+
+.date-field__inputs--dual {
+  grid-template-columns: 2fr 1fr;
+}
+
+.date-field__inputs input {
+  border: 1px solid rgba(9, 30, 66, 0.12);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #172b4d;
+  background: rgba(255, 255, 255, 0.96);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.date-field__inputs input[type='time'] {
+  font-variant-numeric: tabular-nums;
+  padding-right: 8px;
+}
+
+.date-field__inputs input:focus-visible {
+  border-color: #0c66e4;
+  box-shadow: 0 0 0 2px rgba(12, 102, 228, 0.16);
+  outline: none;
+}
+
+.date-field__inputs input:disabled {
+  background: rgba(231, 235, 243, 0.6);
+  color: rgba(68, 84, 111, 0.6);
+  cursor: not-allowed;
+}
+
+.date-field__inputs input::placeholder {
+  color: rgba(68, 84, 111, 0.8);
+}

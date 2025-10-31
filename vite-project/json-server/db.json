@@ -1,0 +1,660 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Thinh",
+      "email": "thinhtattoo2006@gmail.com",
+      "password": "Thinh123@"
+    },
+    {
+      "id": 2,
+      "name": "Thinh Daden",
+      "email": "thinhdaden@example.com",
+      "password": "Password123@"
+    },
+    {
+      "id": 3,
+      "email": "thinhtattoo@gmail.com",
+      "password": "Thinhdaden2006@"
+    },
+    {
+      "id": 4,
+      "email": "ninethor2006@gmail.com",
+      "password": "Thinhdaden190306@"
+    },
+    {
+      "email": "thinhtattoo1@gmail.com",
+      "password": "Thinhdaden2006@",
+      "id": 5
+    },
+    {
+      "email": "thinhdaden@gmail.com",
+      "password": "Thinhdaden123@",
+      "id": 6
+    },
+    {
+      "name": "thinhvip",
+      "email": "thinhdeptrai@gmail.com",
+      "password": "Thinhdaden2006@",
+      "id": 7
+    },
+    {
+      "name": "quynhnguyen",
+      "email": "quynh2006@gmail.com",
+      "password": "Quynhnguyen123@",
+      "id": 8
+    }
+  ],
+  "boards": [
+    {
+      "id": 1,
+      "title": "Year-end Party Planning",
+      "background": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=60",
+      "color": "#0c66e4",
+      "workspace": "Your Workspaces",
+      "isStarred": true,
+      "isClosed": false,
+      "ownerId": 1,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Marketing Campaign Q4",
+      "background": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=60",
+      "color": "#43b47f",
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": false,
+      "ownerId": 1,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "VIP Customer Event",
+      "background": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60",
+      "color": "#ff7a00",
+      "workspace": "Your Workspaces",
+      "isStarred": true,
+      "isClosed": false,
+      "ownerId": 1,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Internal Ops (Closed)",
+      "background": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=60",
+      "color": "#8c7ae6",
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": true,
+      "ownerId": 1,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Product Testing Board",
+      "background": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=60",
+      "color": "#ffb347",
+      "workspace": "Team Workspace",
+      "isStarred": false,
+      "isClosed": false,
+      "ownerId": 2,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": false,
+      "title": "2",
+      "color": "#ff7a00",
+      "background": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 5,
+      "id": 6,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": false,
+      "title": "thinhdaden",
+      "color": "#ff7a00",
+      "background": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 5,
+      "id": 7,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": false,
+      "title": "123",
+      "color": "#ff7a00",
+      "background": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 5,
+      "id": 8,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": true,
+      "isClosed": false,
+      "title": "123",
+      "color": "#ff7a00",
+      "background": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 4,
+      "id": 10,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": false,
+      "title": "2",
+      "color": "#ff00c3",
+      "background": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 8,
+      "id": 11,
+      "labels": [
+        {
+          "id": "label-done",
+          "name": "Done",
+          "color": "#43B47F"
+        },
+        {
+          "id": "label-urgent",
+          "name": "Urgent",
+          "color": "#FF6B6B"
+        },
+        {
+          "id": "label-todo",
+          "name": "Todo",
+          "color": "#FFB347"
+        },
+        {
+          "id": "label-inprogress",
+          "name": "In-progress",
+          "color": "#8C7AE6"
+        }
+      ]
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": true,
+      "isClosed": false,
+      "title": "2",
+      "color": "#ff7a00",
+      "background": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 4,
+      "id": 12
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": true,
+      "isClosed": false,
+      "title": "1",
+      "color": "#7000ff",
+      "background": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 8,
+      "id": 14
+    },
+    {
+      "workspace": "Your Workspaces",
+      "isStarred": false,
+      "isClosed": false,
+      "title": "niohipo",
+      "color": "#00e676",
+      "background": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60",
+      "ownerId": 8,
+      "id": 16
+    }
+  ],
+  "lists": [
+    {
+      "id": 1,
+      "boardId": 1,
+      "title": "Todo"
+    },
+    {
+      "id": 2,
+      "boardId": 1,
+      "title": "In-progress"
+    },
+    {
+      "id": 3,
+      "boardId": 1,
+      "title": "Done"
+    },
+    {
+      "id": 4,
+      "boardId": 2,
+      "title": "Backlog"
+    },
+    {
+      "id": 5,
+      "boardId": 2,
+      "title": "Review"
+    },
+    {
+      "boardId": 12,
+      "title": "nghỉ",
+      "id": 6
+    },
+    {
+      "boardId": 12,
+      "title": "3r32r2",
+      "id": 7
+    },
+    {
+      "boardId": 14,
+      "title": "d",
+      "id": 8
+    },
+    {
+      "boardId": 11,
+      "title": "list ngày nhỉ",
+      "id": 9
+    },
+    {
+      "boardId": 11,
+      "title": "312312",
+      "id": 10
+    },
+    {
+      "boardId": 11,
+      "title": "đi học",
+      "id": 11
+    },
+    {
+      "boardId": 16,
+      "title": "2r32",
+      "id": 12
+    },
+    {
+      "boardId": 16,
+      "title": "2r3",
+      "id": 13
+    },
+    {
+      "boardId": 14,
+      "title": "đâ",
+      "id": 14
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "listId": 1,
+      "title": "Thuê DJ",
+      "description": "Liên hệ DJ và chốt playlist cho sự kiện.",
+      "completed": true,
+      "labels": [
+        "label-done"
+      ],
+      "startDate": "2025-02-20",
+      "dueDate": "2025-02-22"
+    },
+    {
+      "id": 2,
+      "listId": 1,
+      "title": "Lên kịch bản chương trình",
+      "description": "Viết kịch bản chi tiết cho MC.",
+      "completed": false,
+      "labels": [
+        "label-inprogress"
+      ],
+      "startDate": "2025-02-23",
+      "dueDate": "2025-02-25"
+    },
+    {
+      "id": 3,
+      "listId": 1,
+      "title": "Chuẩn bị backdrop",
+      "description": "",
+      "completed": false,
+      "labels": [
+        "label-todo"
+      ],
+      "startDate": null,
+      "dueDate": null
+    },
+    {
+      "id": 4,
+      "listId": 2,
+      "title": "Book photographer",
+      "description": "",
+      "completed": false,
+      "labels": [
+        "label-urgent"
+      ],
+      "startDate": null,
+      "dueDate": null
+    },
+    {
+      "id": 5,
+      "listId": 2,
+      "title": "Kiểm tra thiết bị âm thanh",
+      "description": "",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null
+    },
+    {
+      "id": 6,
+      "listId": 3,
+      "title": "Xác nhận nhà tài trợ",
+      "description": "Liên hệ và ký văn bản thỏa thuận.",
+      "completed": true,
+      "labels": [
+        "label-done"
+      ],
+      "startDate": "2025-02-10",
+      "dueDate": "2025-02-18"
+    },
+    {
+      "id": 7,
+      "listId": 4,
+      "title": "Brainstorm ideas",
+      "description": "",
+      "completed": false,
+      "labels": [
+        "label-todo"
+      ],
+      "startDate": null,
+      "dueDate": null
+    },
+    {
+      "id": 8,
+      "listId": 4,
+      "title": "Collect feedback",
+      "description": "",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null
+    },
+    {
+      "id": 9,
+      "listId": 5,
+      "title": "Prepare report draft",
+      "description": "",
+      "completed": false,
+      "labels": [
+        "label-inprogress"
+      ],
+      "startDate": null,
+      "dueDate": null
+    },
+    {
+      "listId": 6,
+      "title": "qeq",
+      "description": "qưeqw",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null,
+      "id": 11
+    },
+    {
+      "listId": 10,
+      "title": "ăn",
+      "description": "ádasdasd",
+      "completed": false,
+      "labels": [
+        "label-done"
+      ],
+      "startDate": null,
+      "dueDate": "2025-10-15T09:00",
+      "id": 13
+    },
+    {
+      "listId": 11,
+      "title": "deadline",
+      "description": "",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": "2025-10-23T09:00",
+      "id": 15
+    },
+    {
+      "listId": 9,
+      "title": "kiêm tra",
+      "description": "",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null,
+      "id": 16
+    },
+    {
+      "listId": 12,
+      "title": "r23",
+      "description": "",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null,
+      "id": 17
+    },
+    {
+      "listId": 13,
+      "title": "23r",
+      "description": "",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null,
+      "id": 18
+    },
+    {
+      "listId": 14,
+      "title": "qưd",
+      "description": "qưd",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null,
+      "id": 19
+    },
+    {
+      "listId": 8,
+      "title": "dqw",
+      "description": "qdw",
+      "completed": false,
+      "labels": [],
+      "startDate": null,
+      "dueDate": null,
+      "id": 20
+    }
+  ]
+}

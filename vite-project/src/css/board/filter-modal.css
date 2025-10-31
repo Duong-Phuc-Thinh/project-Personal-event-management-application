@@ -1,0 +1,23 @@
+.board-filter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.board-filter-section header {
+  font-weight: 600;
+  color: #172b4d;
+}
+
+.board-filter-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #172b4d;
+}
+
+.board-filter-option--label .label-badge {
+  min-width: 90px;
+  justify-content: flex-start;
+}
